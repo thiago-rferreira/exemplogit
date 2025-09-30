@@ -1,4 +1,4 @@
-Como subir no git!
+Como subir no git a primeira vez!
 
 git init 
 git add .
@@ -15,5 +15,10 @@ fazer o push
 o primeiro push tem que indicar a branch main
 -> git push -u origin main
 
-os proximos, podem ser só 
+--------------------------------------------------------------------------------
+
+Como continuar enviando os itens para o git?
+Sempre que eu fizer uma alteração relevante e dividida por partes, eu preciso subir
+-> git add .  ou git add [arquivo]
+-> git commit -m 'mensagem do que eu fiz'
 -> git push
