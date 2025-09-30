@@ -1,1 +1,19 @@
 Como subir no git!
+
+git init 
+git add .
+git commit -m 'subindo meu primeiro git'
+
+A proxima etapa:
+é ir até o github e criar um repo online
+em new
+
+git remote add origin [url]
+git remote add origin https://github.com/thiago-rferreira/exemplogit.git
+
+fazer o push
+o primeiro push tem que indicar a branch main
+-> git push -u origin main
+
+os proximos, podem ser só 
+-> git push
